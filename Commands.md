@@ -76,6 +76,7 @@ public class CommandClass implements CommandRegistrable {
         // Implementation
     }
 }
+```
 
 ## Legacy pre-v2
 
