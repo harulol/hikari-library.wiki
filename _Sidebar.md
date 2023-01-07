@@ -2,6 +2,7 @@
 [Home](https://github.com/harulol/hikari-library/wiki)
 
 ### Main Features
+[Commands](https://github.com/harulol/hikari-library/wiki/Commands)<br/>
 [Event Subscriptions](https://github.com/harulol/hikari-library/wiki/Event-Subscriptions)<br/>
 [GUIs' Basics](https://github.com/harulol/hikari-library/wiki/Inventory-Menus)
 
