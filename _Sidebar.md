@@ -8,4 +8,5 @@
 
 ### Miscellaneous Features
 [Sporadic Messenger](https://github.com/harulol/hikari-library/wiki/Miscellaneous-QoL#sporadic-messenger)
+
 [Progressions](https://github.com/harulol/hikari-library/wiki/Miscellaneous-QoL#progressions)
