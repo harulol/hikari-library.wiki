@@ -7,6 +7,5 @@
 [GUIs' Basics](https://github.com/harulol/hikari-library/wiki/Inventory-Menus)
 
 ### Miscellaneous Features
-[Sporadic Messenger](https://github.com/harulol/hikari-library/wiki/Miscellaneous-QoL#sporadic-messenger)
-
+[Sporadic Messenger](https://github.com/harulol/hikari-library/wiki/Miscellaneous-QoL#sporadic-messenger)<br/>
 [Progressions](https://github.com/harulol/hikari-library/wiki/Miscellaneous-QoL#progressions)
