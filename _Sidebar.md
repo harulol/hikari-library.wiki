@@ -4,7 +4,8 @@
 ### Main Features
 [Commands](https://github.com/harulol/hikari-library/wiki/Commands)<br/>
 [Event Subscriptions](https://github.com/harulol/hikari-library/wiki/Event-Subscriptions)<br/>
-[GUIs' Basics](https://github.com/harulol/hikari-library/wiki/Inventory-Menus)
+[GUIs' Basics](https://github.com/harulol/hikari-library/wiki/Inventory-Menus)<br/>
+[Internationalization](https://github.com/harulol/hikari-library/wiki/Internationalization)
 
 ### Miscellaneous Features
 [Sporadic Messenger](https://github.com/harulol/hikari-library/wiki/Miscellaneous-QoL#sporadic-messenger)<br/>
